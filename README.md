@@ -15,4 +15,4 @@ Ce dépôt rassemble les programmes que j'écris au fil de ma formation.
 
 ## Remarque
 
-Le mot de passe de `acces.py` est fictif. Il est écrit en clair dans le code uniquement pour la démonstration. Dans un vrai programme, on ne stocke jamais un mot de passe en clair : on enregistre son empreinte (hash), qu'il est impossible d'inverser.
+Le mot de passe de `acces.py` est fictif. Il est écrit en clair dans le code uniquement pour la démonstration. 																																																																																																																																																																																																																																						
